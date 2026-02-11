@@ -429,10 +429,6 @@ const App = () => {
             contentEditable={true}
             suppressContentEditableWarning={true}
             dangerouslySetInnerHTML={{ __html: editableContent }}
-            onInput={(e) => {
-              // Auto-save to state while typing
-              setEditableContent(e.currentTarget.innerHTML);
-            }}
           />
 
           <div className="editor-footer">
